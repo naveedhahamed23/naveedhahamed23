@@ -11,10 +11,10 @@
 <a href="https://naveedhahamed23.github.io/portfolio/">
 <img src="https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/in/navee-89b659370">
+<a href="https://www.linkedin.com/in/naveedh-ahamed-89b659370">
 <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:naveedhah@gmail.com">
+<a href="mailto:naveedhahamed@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
@@ -142,7 +142,7 @@ I'm focused on developing my Python skills, understanding AI concepts, experimen
 
 **Interested in AI, technology, or building something interesting? Let's connect.**
 
-<a href="https://www.linkedin.com/in/navee-89b659370">
+<a href="https://www.linkedin.com/in/naveedh-ahamed-89b659370">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-6366F1?style=for-the-badge&logo=linkedin"/>
 </a>
 
@@ -150,7 +150,7 @@ I'm focused on developing my Python skills, understanding AI concepts, experimen
 <img src="https://img.shields.io/badge/Portfolio-Explore-312E81?style=for-the-badge&logo=googlechrome"/>
 </a>
 
-<a href="mailto:naveedhah@gmail.com">
+<a href="mailto:naveedhahamed@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
